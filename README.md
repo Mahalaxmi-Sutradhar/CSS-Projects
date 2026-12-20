@@ -1,5 +1,5 @@
-Various CSS projects made with: 
-• CSS 
+Various CSS projects made with:
+• CSS
 • HTML
 
 Author
