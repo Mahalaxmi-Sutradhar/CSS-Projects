@@ -1,8 +1,6 @@
-Google Homepage
-
-A google homepage clone made with technologies like:
-• CSS
-• HTML5
+Various CSS projects made with: 
+• CSS 
+• HTML
 
 Author
 Mahalaxmi Sutradhar
